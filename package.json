@@ -1,0 +1,17 @@
+{
+  "name": "studentattendence",
+  "version": "1.0.0",
+  "description": "A professional multi-page student attendance management website built with HTML, CSS, and modular JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "live": "^0.1.19",
+    "server": "^1.0.42"
+  }
+}
