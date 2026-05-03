@@ -1,17 +1,14 @@
 {
-  "name": "studentattendence",
-  "version": "1.0.0",
-  "description": "A professional multi-page student attendance management website built with HTML, CSS, and modular JavaScript.",
-  "main": "index.js",
+  "name": "student-attendance-mern",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Student attendance portal — React + Express + MongoDB (MERN)",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
-    "live": "^0.1.19",
-    "server": "^1.0.42"
+    "concurrently": "^9.1.0"
   }
 }
